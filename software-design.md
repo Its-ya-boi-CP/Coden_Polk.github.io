@@ -33,10 +33,11 @@ Additional classes and interfaces add complexity, but they help identify which p
 
 The enhancement did not fix plaintext passwords or the absence of user-specific inventory. Those remain important security concerns.
 
-## Source and narrative
+## Download code and narrative
 
-[Original Android Inventory Manager repository](https://github.com/Its-ya-boi-CP/Mobile_Development-). The enhanced source ZIP and Word narrative are included in the local final submission package and still need to be uploaded under this site's assets folder.
+- [Original source (.zip)](CS499_Original_Inventory_Manager.zip)
+- [Enhancement One source (.zip)](CS499_Enhancement_One_Design.zip)
+- [Enhancement One Word narrative (.docx)](CS499_Enhancement_One_Software_Design_Narrative.docx)
+- [Read the full narrative online](assets/narratives/enhancement-one.html)
 
-## Full enhancement narrative
-
-[Read the complete Enhancement One narrative](assets/narratives/enhancement-one.html). The separate Word copy is in the final submission ZIP.
+[Original mobile development repository](https://github.com/Its-ya-boi-CP/Mobile_Development-).
