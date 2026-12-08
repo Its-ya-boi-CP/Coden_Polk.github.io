@@ -37,10 +37,11 @@ Standalone verification passed **11 Java history-model/service assertions** and 
 
 Passwords remain in plaintext, inventory is not scoped per user, and this local history is not tamper-proof. The app is an educational project, not production-ready.
 
-## Source and narrative
+## Download code and narrative
 
-[Original Android Inventory Manager repository](https://github.com/Its-ya-boi-CP/Mobile_Development-). The enhanced project ZIP and finalized Word narrative are in the local final submission package awaiting upload.
+- [Original source (.zip)](CS499_Original_Inventory_Manager.zip)
+- [Enhancement Three source (.zip)](CS499_Enhancement_Three_Databases.zip)
+- [Enhancement Three Word narrative (.docx)](CS499_Milestone_Four_Enhancement_Three_Narrative_Final.docx)
+- [Read the full narrative online](assets/narratives/enhancement-three.html)
 
-## Full enhancement narrative
-
-[Read the complete Enhancement Three narrative](assets/narratives/enhancement-three.html). The separate Word copy is in the final submission ZIP.
+[Original mobile development repository](https://github.com/Its-ya-boi-CP/Mobile_Development-).
