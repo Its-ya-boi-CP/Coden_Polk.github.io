@@ -44,3 +44,7 @@ The enhancement taught me to define the exact behavior of a search, compare alte
 ## Source and narrative
 
 [Original Android Inventory Manager repository](https://github.com/Its-ya-boi-CP/Mobile_Development-). The enhanced source archive and Word narrative are in the local final submission package awaiting GitHub upload.
+
+## Full enhancement narrative
+
+[Read the complete Enhancement Two narrative](assets/narratives/enhancement-two.html). The separate Word copy is in the final submission ZIP.
