@@ -36,3 +36,7 @@ The enhancement did not fix plaintext passwords or the absence of user-specific 
 ## Source and narrative
 
 [Original Android Inventory Manager repository](https://github.com/Its-ya-boi-CP/Mobile_Development-). The enhanced source ZIP and Word narrative are included in the local final submission package and still need to be uploaded under this site's assets folder.
+
+## Full enhancement narrative
+
+[Read the complete Enhancement One narrative](assets/narratives/enhancement-one.html). The separate Word copy is in the final submission ZIP.
