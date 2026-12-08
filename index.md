@@ -58,3 +58,5 @@ This portfolio documents a progression from a basic inventory application to sof
 - [Enhancement Three: Databases](databases.html)
 
 **Download status:** Source ZIPs and Word documents are prepared in the separate final portfolio package, but their downloadable copies still need to be uploaded to this GitHub repository.
+
+[Read the full professional self-assessment](assets/narratives/professional-self-assessment.html).
