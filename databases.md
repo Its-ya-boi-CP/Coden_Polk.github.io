@@ -40,3 +40,7 @@ Passwords remain in plaintext, inventory is not scoped per user, and this local 
 ## Source and narrative
 
 [Original Android Inventory Manager repository](https://github.com/Its-ya-boi-CP/Mobile_Development-). The enhanced project ZIP and finalized Word narrative are in the local final submission package awaiting upload.
+
+## Full enhancement narrative
+
+[Read the complete Enhancement Three narrative](assets/narratives/enhancement-three.html). The separate Word copy is in the final submission ZIP.
