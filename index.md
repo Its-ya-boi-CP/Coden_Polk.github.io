@@ -57,6 +57,17 @@ This portfolio documents a progression from a basic inventory application to sof
 
 - [Enhancement Three: Databases](databases.html)
 
-**Download status:** Source ZIPs and Word documents are prepared in the separate final portfolio package, but their downloadable copies still need to be uploaded to this GitHub repository.
+## Download the original and enhanced artifacts
+
+- [Original Android Inventory Manager source (.zip)](CS499_Original_Inventory_Manager.zip)
+- [Enhancement One — Software Engineering source (.zip)](CS499_Enhancement_One_Design.zip)
+- [Enhancement One narrative (.docx)](CS499_Enhancement_One_Software_Design_Narrative.docx)
+- [Enhancement Two — Algorithms source (.zip)](CS499_Enhancement_Two_Algorithms.zip)
+- [Enhancement Two narrative (.docx)](CS499_Enhancement_Two_Algorithms_Narrative.docx)
+- [Enhancement Three — Databases source (.zip)](CS499_Enhancement_Three_Databases.zip)
+- [Enhancement Three narrative (.docx)](CS499_Milestone_Four_Enhancement_Three_Narrative_Final.docx)
+- [Professional self-assessment (.docx)](CS499_Professional_Self_Assessment.docx)
+
+**Remaining:** Add the code-review video and verify the Android build and emulator tests.
 
 [Read the full professional self-assessment](assets/narratives/professional-self-assessment.html).
