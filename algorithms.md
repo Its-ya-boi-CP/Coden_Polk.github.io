@@ -24,16 +24,11 @@ The matching rule is explicit: `lap` matches `Laptop`, but `top` does not; this 
 ## Algorithm trade-offs
 
 | Operation | Approximate cost | Trade-off |
-
 |---|---|---|
-
-| Build index | O(n log n) | Rebuild cost and O(n) space |
-
-| Indexed prefix lookup | O(log n + k) | k candidate matches before sorting |
-
-| Linear baseline | O(n) | Simple; may suit tiny inventories |
-
-| Optional result sorting | O(r log r) | Additional work for r results |
+| Build index | `O(n log n)` | Rebuild cost and `O(n)` extra space |
+| Indexed prefix lookup | `O(log n + k)` | `k` candidate matches before sorting |
+| Linear baseline | `O(n)` | Simple; may suit tiny inventories |
+| Optional result sorting | `O(r log r)` | Additional work for `r` results |
 
 ## Verification and reflection
 
