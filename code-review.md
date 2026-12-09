@@ -37,6 +37,8 @@ Account access, inventory item creation, quantity adjustments, deleting products
 
 ## Required code-review recording
 
-**The video itself has not been located in the available project files.** The final portfolio still needs a direct link to the actual recorded code review. This written overview is not a substitute for the required video.
+[**Watch my CS 499 Code Review — Android Inventory Manager (YouTube)**](https://youtu.be/nvImzDI-7Qk)
+
+This is my original code-review recording, created before completing the three capstone enhancements. It walks through the starting application and the improvements planned for the ePortfolio.
 
 [Original Android Inventory Manager repository](https://github.com/Its-ya-boi-CP/Mobile_Development-)
