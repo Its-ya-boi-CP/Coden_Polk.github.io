@@ -71,3 +71,7 @@ This portfolio documents a progression from a basic inventory application to sof
 **Remaining:** Verify the Android Studio build and emulator tests, and confirm the portfolio links and final submission requirements.
 
 [Read the full professional self-assessment](assets/narratives/professional-self-assessment.html).
+
+## Verification report
+
+[Read the final Android Inventory Manager testing report](CS499_Final_Inventory_Manager_Test_Report.html). The report documents **84 passed standalone checks** (65 algorithm assertions, 11 history checks, and 8 SQLite checks), plus source/resource validation. **A complete Android Studio build, emulator run, and on-device migration test remain unverified**.
