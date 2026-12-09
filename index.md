@@ -49,7 +49,7 @@ This portfolio documents a progression from a basic inventory application to sof
 
 - [Original Android Inventory Manager repository](https://github.com/Its-ya-boi-CP/Mobile_Development-)
 
-- [Code Review](code-review.html) — **video recording link still needs to be added**.
+- [Code Review](code-review.html) — [watch the recorded code review on YouTube](https://youtu.be/nvImzDI-7Qk).
 
 - [Enhancement One: Software Design and Engineering](software-design.html)
 
@@ -68,6 +68,6 @@ This portfolio documents a progression from a basic inventory application to sof
 - [Enhancement Three narrative (.docx)](CS499_Milestone_Four_Enhancement_Three_Narrative_Final.docx)
 - [Professional self-assessment (.docx)](CS499_Professional_Self_Assessment.docx)
 
-**Remaining:** Add the code-review video and verify the Android build and emulator tests.
+**Remaining:** Verify the Android Studio build and emulator tests, and confirm the portfolio links and final submission requirements.
 
 [Read the full professional self-assessment](assets/narratives/professional-self-assessment.html).
