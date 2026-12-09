@@ -45,3 +45,7 @@ Passwords remain in plaintext, inventory is not scoped per user, and this local 
 - [Read the full narrative online](assets/narratives/enhancement-three.html)
 
 [Original mobile development repository](https://github.com/Its-ya-boi-CP/Mobile_Development-).
+
+## Testing evidence
+
+[Read the final test report](CS499_Final_Inventory_Manager_Test_Report.html). The report explains the **84 standalone checks that passed** and clearly distinguishes them from the **Android Gradle build, emulator tests, and on-device database migration that have not been verified**.
